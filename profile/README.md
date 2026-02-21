@@ -4,9 +4,13 @@ This github is dedicated to the Research & Development of the Mario and Luigi 3D
 
 # Current Projects
 
-[Mario & Luigi Dream Team decompilation](https://github.com/Mario-and-Luigi-3Ds-R-D/MILLI4C)
+[Mario & Luigi Dream Team decompilation](https://github.com/Mario-and-Luigi-3Ds-R-D/MILLI4C) (Hiatus, dev work behind the scenes though)
 
 [CTRSDK-4_2_5](https://github.com/Mario-and-Luigi-3Ds-R-D/CTRSDK-4_2_5)
+
+[NintendoWare](https://github.com/Mario-and-Luigi-3Ds-R-D/NintendoWareRs/tree/main)
+
+LibraryMessageStudio (LMS)
 
 # Join our organization!
 
